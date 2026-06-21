@@ -1,0 +1,97 @@
+# GEO Test Co
+
+> Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).
+
+GEO Test Co is online at https://wbtest-geo.alastor.space/.
+
+## Key pages
+- [GEO Test Co](https://wbtest-geo.alastor.space/): GEO Test Co page
+- [Privacy](https://wbtest-geo.alastor.space/privacy): Privacy page
+- [Terms](https://wbtest-geo.alastor.space/terms): Terms page
+
+## FAQ
+### What is GEO Test Co?
+Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).
+
+### Where can I find GEO Test Co?
+GEO Test Co is available at https://wbtest-geo.alastor.space/.
+
+## Full content
+
+### Outline
+- Deep work, on a timer that learns your rhythm
+  - Why FocusLoop
+    - Adaptive sessions
+    - Zero nags
+    - Private by default
+  - Frequently asked questions
+  - Join the waitlist
+
+### Page text
+
+FocusLoop 
+ Features 
+ FAQ 
+ Privacy 
+ 
+ 
+ 
+
+ 
+ 
+ Deep work, on a timer that learns your rhythm 
+ FocusLoop measures how long you actually stay in flow and tunes each session to match. No streaks to guilt-trip you — just longer, calmer focus blocks over time. 
+ Join the waitlist 
+ 
+
+ 
+ Why FocusLoop 
+ 
+ 
+ Adaptive sessions 
+ Your focus window grows as your attention does. Start at 18 minutes, end up at 90. 
+ 
+ 
+ Zero nags 
+ No streaks, no red badges. Missing a day costs you nothing. 
+ 
+ 
+ Private by default 
+ Session data stays on your device. Analytics are anonymous and cookie-free. 
+ 
+ 
+ 
+
+ 
+ Frequently asked questions 
+ 
+ What is FocusLoop? 
+ FocusLoop is a deep-work timer that adapts session length to your measured attention span instead of a fixed 25-minute block. 
+ 
+ 
+ How is it different from Pomodoro? 
+ Pomodoro is fixed at 25 minutes. FocusLoop learns your personal flow window and lengthens sessions as your focus improves. 
+ 
+ 
+ Is my data private? 
+ Yes. Session timing stays on your device, and our analytics are anonymous and cookie-free. 
+ 
+ 
+
+ 
+ Join the waitlist 
+ 
+ Email address 
+ 
+ Request access 
+ 
+ 
+ 
+
+ 
+ 
+ Privacy 
+ Terms 
+ Sitemap 
+ 
+ &copy; FocusLoop. A website-builder auto-extras sample.

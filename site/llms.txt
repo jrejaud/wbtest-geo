@@ -1,0 +1,17 @@
+# GEO Test Co
+
+> Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).
+
+GEO Test Co is online at https://wbtest-geo.alastor.space/.
+
+## Key pages
+- [GEO Test Co](https://wbtest-geo.alastor.space/): GEO Test Co page
+- [Privacy](https://wbtest-geo.alastor.space/privacy): Privacy page
+- [Terms](https://wbtest-geo.alastor.space/terms): Terms page
+
+## FAQ
+### What is GEO Test Co?
+Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).
+
+### Where can I find GEO Test Co?
+GEO Test Co is available at https://wbtest-geo.alastor.space/.

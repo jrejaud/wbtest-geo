@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusLoop — Deep work timer that learns your rhythm</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b0b0f; color:#e9e9ee;
+         font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.6; }
+  a { color:#9cc2ff; }
+  a:hover, a:focus { color:#c4daff; }
+  :focus-visible { outline:3px solid #9cc2ff; outline-offset:2px; }
+  header, main, footer { max-width:60rem; margin:0 auto; padding:0 1.25rem; }
+  header { padding-top:2rem; }
+  nav ul { list-style:none; display:flex; gap:1.25rem; padding:0; margin:0; font-size:0.95rem; }
+  .hero { padding:4rem 0 3rem; }
+  .hero h1 { font-size:clamp(2rem,5vw,3.25rem); line-height:1.1; margin:0 0 1rem; }
+  .hero p { font-size:1.15rem; color:#c9c9d2; max-width:38rem; }
+  .cta { display:inline-block; margin-top:1.5rem; background:#5b8cff; color:#08080b;
+         font-weight:700; padding:0.8rem 1.5rem; border-radius:0.6rem; text-decoration:none; }
+  .cta:hover, .cta:focus { background:#7ba3ff; color:#08080b; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.5rem; padding:2rem 0; }
+  .feature h3 { margin:0 0 0.4rem; font-size:1.1rem; }
+  .feature p { margin:0; color:#b6b6c0; }
+  section { padding:2rem 0; }
+  h2 { font-size:1.6rem; margin:0 0 1rem; }
+  details { border-top:1px solid #26262e; padding:0.85rem 0; }
+  summary { cursor:pointer; font-weight:600; }
+  footer { border-top:1px solid #26262e; padding-top:1.5rem; padding-bottom:3rem; margin-top:2rem; color:#9a9aa4; font-size:0.95rem; }
+  footer a { margin-right:1rem; }
+</style>
+
+<!-- auto-extras:start -->
+<meta name="description" content="Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).">
+<link rel="canonical" href="https://wbtest-geo.alastor.space/">
+
+<!-- OpenGraph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GEO Test Co">
+<meta property="og:title" content="GEO Test Co">
+<meta property="og:description" content="Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).">
+<meta property="og:url" content="https://wbtest-geo.alastor.space/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wbtest-geo.alastor.space/og-image.png">
+<meta property="og:image:alt" content="GEO Test Co">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GEO Test Co">
+<meta name="twitter:description" content="Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).">
+<meta name="twitter:image" content="https://wbtest-geo.alastor.space/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b0b0f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GEO Test Co",
+  "url": "https://wbtest-geo.alastor.space/",
+  "description": "Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).",
+  "email": "hello@wbtest-geo.alastor.space"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "GEO Test Co",
+  "url": "https://wbtest-geo.alastor.space/",
+  "description": "Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots)."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "GEO Demo",
+  "description": "Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots).",
+  "provider": {
+    "@type": "Organization",
+    "name": "GEO Test Co",
+    "url": "https://wbtest-geo.alastor.space/"
+  },
+  "areaServed": "Worldwide"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is GEO Test Co?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sample landing page deployed to verify the website-builder GEO contract (llms.txt + AI-crawler robots)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with GEO Test Co?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visit https://wbtest-geo.alastor.space/ and follow the call to action to sign up or request access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is GEO Test Co free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pricing details are available on the GEO Test Co website. Get in touch to learn more."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://wbtest-geo.alastor.space/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Privacy",
+      "item": "https://wbtest-geo.alastor.space/privacy"
+    }
+  ]
+}
+</script>
+<!-- auto-extras:end -->
+</head>
+<body>
+<header>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="/">FocusLoop</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Deep work, on a timer that learns your rhythm</h1>
+    <p>FocusLoop measures how long you actually stay in flow and tunes each session to match. No streaks to guilt-trip you — just longer, calmer focus blocks over time.</p>
+    <a class="cta" href="#waitlist">Join the waitlist</a>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <h2 id="features-title">Why FocusLoop</h2>
+    <div class="features">
+      <article class="feature">
+        <h3>Adaptive sessions</h3>
+        <p>Your focus window grows as your attention does. Start at 18 minutes, end up at 90.</p>
+      </article>
+      <article class="feature">
+        <h3>Zero nags</h3>
+        <p>No streaks, no red badges. Missing a day costs you nothing.</p>
+      </article>
+      <article class="feature">
+        <h3>Private by default</h3>
+        <p>Session data stays on your device. Analytics are anonymous and cookie-free.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <details>
+      <summary>What is FocusLoop?</summary>
+      <p>FocusLoop is a deep-work timer that adapts session length to your measured attention span instead of a fixed 25-minute block.</p>
+    </details>
+    <details>
+      <summary>How is it different from Pomodoro?</summary>
+      <p>Pomodoro is fixed at 25 minutes. FocusLoop learns your personal flow window and lengthens sessions as your focus improves.</p>
+    </details>
+    <details>
+      <summary>Is my data private?</summary>
+      <p>Yes. Session timing stays on your device, and our analytics are anonymous and cookie-free.</p>
+    </details>
+  </section>
+
+  <section id="waitlist" aria-labelledby="waitlist-title">
+    <h2 id="waitlist-title">Join the waitlist</h2>
+    <form action="https://formspree.io/f/placeholder" method="post">
+      <label for="email">Email address</label><br>
+      <input id="email" name="email" type="email" autocomplete="email" required
+             style="margin:0.5rem 0; padding:0.6rem; width:min(20rem,100%); border-radius:0.4rem; border:1px solid #3a3a44; background:#15151c; color:#e9e9ee;"><br>
+      <button type="submit" class="cta" style="border:0; cursor:pointer;">Request access</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="/sitemap.xml">Sitemap</a>
+  </p>
+  <p>&copy; FocusLoop. A website-builder auto-extras sample.</p>
+</footer>
+</body>
+</html>
